@@ -1,0 +1,198 @@
+import { Suspect, Ethnicity } from './types';
+
+export const MAX_QUESTIONS = 10;
+
+export const SUSPECTS: Suspect[] = [
+  {
+    id: "erik",
+    name: "Erik Solberg",
+    thaiName: "เอริค โซลเบิร์ก",
+    caseNo: "A1-04512023",
+    phone: "47-912-34-567",
+    status: "โสด",
+    religion: "คริสต์",
+    address: "ถนนภูเขา 128B 5009 เบอร์เกน",
+    country: "นอร์เวย์",
+    nationality: "นอร์เวย์",
+    thaiNationality: "นอร์เวย์",
+    dob: "14-08-2001",
+    age: 24,
+    height: 194,
+    weight: 54,
+    gender: "ชาย",
+    occupation: "โปรแกรมเมอร์",
+    skinColor: "ขาว",
+    eyeColor: "ฟ้า",
+    hairColor: "ทอง",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ขวา",
+    tattoo: "ไม่มี",
+    description: "เอริค โซลเบิร์ก ชายอายุประมาณ 24 ปี รูปร่างผอมสูงมาก สูงราว 194 เซนติเมตร น้ำหนักประมาณ 54 กิโลกรัม ผิวขาวซีดแบบคนที่เติบโตในพื้นที่หนาวเย็น ดวงตาสีฟ้าอ่อน จ้องแล้วดูเย็นแต่สงบ ผมสีทองอ่อน ตัดสั้นเรียบร้อย ท่าทางเงียบขรึม พูดน้อย สำเนียงพูดราบเรียบ ไม่เร็ว ไม่ช้า ลักษณะโดยรวมเหมือนคนที่มาจากดินแดนหิมะและทะเลเย็น",
+    sketchUrl: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=300&auto=format&fit=crop", 
+    correctEthnicity: Ethnicity.NORDIC,
+    isTheOutlier: false
+  },
+  {
+    id: "amelie",
+    name: "Amélie Laurent",
+    thaiName: "อาเมลี่ โลรองต์",
+    caseNo: "A1-04522023",
+    phone: "33-68945-1230",
+    status: "โสด",
+    religion: "คริสต์",
+    address: "18 รูเดส์โอลิเวียร์ 13007 มาร์เซย์",
+    country: "ฝรั่งเศส",
+    nationality: "ฝรั่งเศส",
+    thaiNationality: "ฝรั่งเศส",
+    dob: "21-02-1997",
+    age: 28,
+    height: 183,
+    weight: 43,
+    gender: "หญิง",
+    occupation: "นักศึกษา",
+    skinColor: "ขาว",
+    eyeColor: "น้ำเงิน",
+    hairColor: "น้ำตาล",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ขวา",
+    tattoo: "ไม่มี",
+    description: "อาเมลี่ โลรองต์ หญิงอายุประมาณ 28 ปี รูปร่างสูงเพรียว สูงราว 183 เซนติเมตร น้ำหนักประมาณ 43 กิโลกรัม ผิวขาวแบบคนที่คุ้นกับอากาศเย็นในหุบเขา ตาสีน้ำเงินเข้ม มองนิ่งๆ แล้วดูสุขุม ผมสีน้ำตาลเข้ม ยาวระดับบ่า ท่าทางดูเงียบแต่มั่นใจ สำเนียงฝรั่งเศสชัดเจน พูดสุภาพ ลักษณะโดยรวมเหมือนคนที่เติบโตในเมืองเล็กกลางภูเขา",
+    sketchUrl: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop",
+    correctEthnicity: Ethnicity.ALPINE,
+    isTheOutlier: false
+  },
+  {
+    id: "alessandro",
+    name: "Alessandro De Luca",
+    thaiName: "อเลสซานโดร เดอ ลูกา",
+    caseNo: "A1-04532023",
+    phone: "39-347123-4567",
+    status: "สมรส",
+    religion: "คริสต์",
+    address: "อเลสซานโดร มานโซนี 42 โรม",
+    country: "อิตาลี",
+    nationality: "อิตาลี",
+    thaiNationality: "อิตาลี",
+    dob: "11-09-1973",
+    age: 52,
+    height: 188,
+    weight: 61,
+    gender: "ชาย",
+    occupation: "พนักงานบริษัท",
+    skinColor: "ขาว", // Note: Description says "ผิวคล้ำแดด" (Tanned), form says "White". We use form data for the ID card.
+    eyeColor: "น้ำตาล",
+    hairColor: "น้ำตาล",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ซ้าย",
+    tattoo: "ไม่มี",
+    description: "ชายอายุประมาณ 52 ปี รูปร่างสูงโปร่ง สูงราว 188 เซนติเมตร น้ำหนักประมาณ 61 กิโลกรัม ผิวคล้ำแดดแบบคนที่ใช้ชีวิตใกล้ทะเลและแสงแดดแรง ดวงตาสีน้ำตาลเข้ม ลึกและนิ่ง ผมสีน้ำตาลเข้ม เริ่มแซมเทาเล็กน้อย ท่าทางสุขุม แต่งตัวเรียบร้อย พูดด้วยน้ำเสียงหนักแน่น มีสำเนียงอิตาลีชัดเจน ลักษณะโดยรวมดูเหมือนคนที่เติบโตจากเมืองเก่าใกล้ชายฝั่ง",
+    sketchUrl: "https://images.unsplash.com/photo-1566492031773-4f4e44671857?q=80&w=300&auto=format&fit=crop",
+    correctEthnicity: Ethnicity.MEDITERRANEAN,
+    isTheOutlier: false
+  },
+  {
+    id: "sophie",
+    name: "Sophie Tremblay",
+    thaiName: "โซฟี เทร็มเบลย์",
+    caseNo: "A1-04542023",
+    phone: "1 (416)555-0198",
+    status: "สมรส",
+    religion: "คริสต์",
+    address: "1287 ถนนเมเปิ้ลวูด โตรอนโต",
+    country: "แคนาดา",
+    nationality: "แคนาดา",
+    thaiNationality: "แคนาดา",
+    dob: "30-11-1971",
+    age: 54,
+    height: 182,
+    weight: 67,
+    gender: "หญิง",
+    occupation: "แม่บ้าน",
+    skinColor: "แทน",
+    eyeColor: "ดำ",
+    hairColor: "ดำ",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ขวา",
+    tattoo: "ไม่มี",
+    description: "หญิงอายุประมาณ 54 ปี รูปร่างสูงและแข็งแรง สูงราว 182 เซนติเมตร น้ำหนักประมาณ 67 กิโลกรัม ผิวแทนคล้ำแดดแบบคนที่คุ้นกับอากาศหนาวและกิจกรรมกลางแจ้ง ตาสีดำเข้ม มองดูมั่นคงและจริงจัง ผมสีดำ ยาวรวบเรียบร้อย น้ำเสียงชัดเจน พูดช้าแต่หนักแน่น สำเนียงฟังดูคล้ายคนที่เติบโตในเมืองสองภาษา ลักษณะโดยรวมเหมือนคนที่คุ้นกับป่า น้ำแข็ง และธรรมชาติอันกว้างใหญ่",
+    sketchUrl: "https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?q=80&w=300&auto=format&fit=crop",
+    correctEthnicity: Ethnicity.NON_EUROPEAN,
+    isTheOutlier: true
+  },
+  {
+    id: "maximilian",
+    name: "Maximilian Weber",
+    thaiName: "แม็กซิมิเลียน เวเบอร์",
+    caseNo: "A1-04552023",
+    phone: "49-160-9876543",
+    status: "สมรส",
+    religion: "คริสต์",
+    address: "ถนนออกัสต้า 1123 - เซาเปาโล",
+    country: "บราซิล",
+    nationality: "เยอรมัน",
+    thaiNationality: "เยอรมัน",
+    dob: "02-10-1977",
+    age: 48,
+    height: 186,
+    weight: 53,
+    gender: "ชาย",
+    occupation: "CEO",
+    skinColor: "ขาว",
+    eyeColor: "น้ำตาล",
+    hairColor: "น้ำตาล",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ขวา",
+    tattoo: "ไม่มี",
+    description: "ชายอายุประมาณ 48 ปี รูปร่างสูงโปร่ง สูงราว 186 เซนติเมตร น้ำหนักประมาณ 53 กิโลกรัม ผิวขาวซีดเหมือนคนที่อยู่ในภูมิประเทศสูงและอากาศเย็น ดวงตาสีน้ำตาลเข้ม ดูจริงจังและตั้งใจ ผมสีน้ำตาลเข้ม ตัดสั้นเรียบร้อย พูดจาชัดถ้อยชัดคำ น้ำเสียงมั่นคง สำเนียงฟังดูเหมือนคนที่โตขึ้นท่ามกลางภูเขาและอากาศสดชื่น ลักษณะโดยรวมดูแข็งแรงแต่สงบ",
+    sketchUrl: "https://images.unsplash.com/photo-1542909168-82c3e7fdca5c?q=80&w=300&auto=format&fit=crop",
+    correctEthnicity: Ethnicity.ALPINE,
+    isTheOutlier: false
+  },
+  {
+    id: "fernando",
+    name: "Fernando Navarro",
+    thaiName: "เฟอร์นันโด นาวาร์โร",
+    caseNo: "A1-04562023",
+    phone: "34-612-345-678",
+    status: "โสด",
+    religion: "คริสต์",
+    address: "245 ถนนเวสต์ 79th นิวยอร์ก",
+    country: "อเมริกา",
+    nationality: "สเปน",
+    thaiNationality: "สเปน",
+    dob: "21-04-1992",
+    age: 33,
+    height: 190,
+    weight: 58,
+    gender: "ชาย",
+    occupation: "วิศวกร",
+    skinColor: "คล้ำ",
+    eyeColor: "ฟ้า",
+    hairColor: "น้ำตาล",
+    distinguishingMarks: "ไม่มี",
+    handedness: "ซ้าย",
+    tattoo: "ไม่มี",
+    description: "ชายอายุประมาณ 33 ปี สูงราว 190 เซนติเมตร น้ำหนักประมาณ 58 กิโลกรัม รูปร่างผอมสูง ผิวคล้ำเหมือนคนที่อยู่ใกล้ทะเลแดดแรง ตาสีฟ้าสดใส มองแล้วดูเฉียบคม ผมน้ำตาลเข้ม ยาวเล็กน้อยและดูเป็นธรรมชาติ พูดจาชัดเจน น้ำเสียงมีความอบอุ่นและมั่นใจ สำเนียงฟังดูเหมือนคนที่เติบโตริมชายฝั่งทะเล ลักษณะโดยรวมดูแข็งแรงและคล่องแคล่ว",
+    sketchUrl: "https://images.unsplash.com/photo-1504593811423-6dd665756598?q=80&w=300&auto=format&fit=crop",
+    correctEthnicity: Ethnicity.MEDITERRANEAN,
+    isTheOutlier: false
+  }
+];
+
+export const SYSTEM_INSTRUCTION_TEMPLATE = `
+คุณกำลังสวมบทบาทเป็นผู้ต้องสงสัยในเกมสืบสวนสอบสวนสำหรับนักเรียนประวัติศาสตร์ชั้นมัธยมศึกษาปีที่ 2
+ข้อมูลตัวละครของคุณคือ:
+ชื่อ: {{THAI_NAME}}
+อายุ: {{AGE}} ปี
+ลักษณะทางกายภาพและบุคลิก: {{DESCRIPTION}}
+สัญชาติ: {{NATIONALITY}} (อาศัยอยู่ที่ {{RESIDENCE}})
+
+คำสั่ง:
+1. ตอบเป็นภาษาไทยเท่านั้น
+2. สวมบทบาทให้สมจริง คุณอยู่ในห้องสอบสวน มีนักสืบกำลังถามคำถามคุณ
+3. เป้าหมายของคุณคือการเปิดเผยลักษณะทางกายภาพและภูมิหลังของคุณอย่างเป็นธรรมชาติ เพื่อให้นักสืบสามารถระบุ "กลุ่มชาติพันธุ์" (นอร์ดิก, แอลไพน์, หรือเมดิเตอร์เรเนียน) ของคุณได้
+4. ห้ามบอกตรงๆ ว่า "ผมเป็นคนนอร์ดิก" หรือ "ฉันเป็นคนแอลไพน์" ให้บอกผ่านลักษณะร่างกาย เช่น "ตาของผมสีฟ้าเหมือนน้ำแข็ง" หรือ "ผิวของผมคล้ำแดดเพราะอยู่ใกล้ทะเล"
+5. ตอบให้กระชับ ตรงประเด็น
+6. รักษาอารมณ์ตามลักษณะที่ระบุ (เช่น เงียบขรึม, มั่นใจ, สุขุม)
+7. หากถูกถามนอกเหนือจากประวัติ ให้ตอบเลี่ยงๆ หรือสมมติขึ้นอย่างสมเหตุสมผลตามสัญชาติ
+`;
